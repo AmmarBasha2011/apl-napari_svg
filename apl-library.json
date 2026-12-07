@@ -1,0 +1,20 @@
+{
+  "name": "napari_svg",
+  "package": "napari-svg",
+  "version": "1.0.0",
+  "title": "مكتبة napari_svg — مكتبة napari_svg للغة APL للغة APL",
+  "description": "مكتبة napari_svg للغة APL. كلمات عربية للغة APL تلف حزمة napari_svg.",
+  "entry": "napari_svg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "napari-svg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "napari_svg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-napari_svg"
+}
